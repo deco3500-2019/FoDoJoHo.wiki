@@ -1,0 +1,70 @@
+# Domain & Problem Space
+
+# Domain Research
+
+# Design Opportunity
+
+# Concept
+
+## Target Audience
+
+# Existing Solutions
+
+# Work Breakdown
+
+# Team Introduction
+As a means of team discovery, each member of Team FoDoJoHo has completed an individual reflection below – this reflection details individual strengths and weaknesses while also considering the aspirations of each team member for the course and Bad Habits Battle Royale project.
+
+## Justin Dong – Bachelor of IT, User-experience Design
+In my experience as a student of user experience design, I have had the privilege to work on a variety of problem areas and domains, providing me with an adaptable and flexible technical and design skillset. I am fascinated by human behaviour and psychology, and how user experience design can influence our interactions with technology. I believe that my strengths lie in understanding and analysing data, using it to inform crucial design decisions. I have also been able to exercise this skill in conducting a variety of user-centred research methods such as design workshops, interviews or walkthroughs to get data that is both necessary and useful, while eliciting and discovering behaviours that may be unexpected. More often than not, these behaviours have had a significant impact on the design of a product - I have often been able to successfully pivot and rework existing concepts due to unexpected feedback.
+
+## Joseph Moroney – Bachelor of Multimedia Design
+As a multimedia design student, I have had the opportunity to work on projects in a wide-breadth of domains, each requiring vastly different skills and knowledge. I strongly believe that this knowledge has equipped me with the ability to rapidly be able to learn new technologies that best fit the project goal I am working on. I work well under the challenge of starting a new project and iterating this through the design process to achieve a better overall result. I complete my best work around a deadline which sometimes limits my contribution to a project in earlier stages of development – this is something I still need to work on. I think this project will have some unique prototyping opportunities in regard to the battle royale element, so I hope to be able to work specifically on the development side of these – this feature will have a lot of discovery involved so I can definitely see a large learning and development opportunity in the future.
+
+## Howard Chen – Bachelor of IT, Software Design
+As an IT software design student, I have completed courses that had me the ability to do various tasks and work on different areas. I believe that my knowledge and skills have ensured my ability to work our current project. My experience working as an UI/UX Specialist in a software development company had me a lot more real life experience in terms of developing software and designing good user experiences. I am able to work under pressure and set a positive tone to the development team. I have issues with time management when there is too much work - this is something that I should be working on. I think this project will involve a large part of user testing, prototyping and user research. I believe that with my level of user experience design skills, there wouldn’t be too much an issue for me to accomplish all the tasks. 
+
+## Fardeen Rashid – Bachelor of IT, User-experience Design
+As a student and tutor of IT UX design. I have been exposed to a plethora of design workshops and skills. This has allowed me to better develop my own skills. I am currently tutoring DECO7140 and DECO1800, I believe this is a great way of reenforcing the knowledge I learnt in first year of university. I am also currently in a work experience program with the customer experience team Department of Transport and Main Roads (TMR), specialising in the user Interaction and user experience side. I enjoy doing entrepreneurship and startup related events. I work closely with the UQ Ideahub team ,specially running events like weekend of startups. I recently did the Singapore Startup program where I was  paired with a social enterprise startup and we had to develop a product. Hence I am not new to this field. I am great at working under pressure and deliver what is needed. However, I also have flaws, I need to work on my time management skills and spreading out work to make it easier on me. I am working on making myself better this semester and I most certainly believe that this wide set of experiences, skills and knowledge will help me and our team to achieve greatness.
+
+# SCORE Analysis
+As discussed above, Team FoDoJoHo has a wide breadth of individual skills, strengths and project aspirations – to bring all of these varying factors a SCORE analysis has been conducted below. This analysis aims to address where FoDoJoHo can excel both inside and outside of the chosen Bad Habits Battle Royale project while also considering the different challenges that the team will face.
+
+## Strengths
+For this analysis, strengths have been dividing into team strengths (resonating and reappearing strengths from the team introduction section) and project strengths (areas that will help the project rapidly and effectively develop).
+
+### Team Strengths
+* Diverse breadth of development knowledge – FoDoJoHo has a wide area of development experience, ranging from web applications to Unity projects to physical computing projects. This breadth will allow for the project’s technology to be chosen purely on the goals of the project (rather than constraining the project based off known technology).
+* Strong communication base and expectations – the members of FoDoJoHo have worked together in past projects and university assignments. This previous experience has already built the foundations for team communication and expectations – all members of FoDoJoHo will be on the same page going into this project.
+* Affluency of visual design/user-interface skills – FoDoJoHo members have excelled in producing unique visual and user-interface designs in the past. These skills will prove useful in the upcoming project.
+
+### Project Strengths
+* Readily accessible target audience – everyone has experienced a behaviour that they have deemed as a ‘bad habit’. This means data can be readily accessed on various different bad habits, how they form and the different triggers for each habit.
+* Readily accessible resources – the topics of ‘changing behaviour’ and ‘habits’ have a plethora of related research and work already conducted. These works can provide unique insights into the topic and help inform the Bad Habits Battle Royale system.
+* Existing non-social solutions – applications and systems already exist that attempt to fix bad habits or change user behaviours; these applications however focus on doing this on an individual basis rather than in a social setting. An existing solution analysis could provide unique insights into positive and negative aspects of these applications – these insights could help inform Bad Habits Battle Royale.
+
+## Challenges
+Similarly to the strengths analysis detailed above, the challenges analysis has been divided into team and project challenges to best highlight all areas of consideration for FoDoJoHo.
+
+### Team Challenges
+* Staying on the same page project-wise – the process of completing different tasks and conducting user research with evolve our individual understanding of the domain space. There is the challenge of constantly sharing this new information back with the group to ensure that the team continually has a joint understanding of the project and its future direction.
+* Exterior work/course commitments – differing work and course commitments adds the challenge of working uniformly on the project. FoDoJoHo will need to keep this in mind when delegating tasks throughout the semester.
+
+### Project Challenges
+* User research across a broad scope – there are many aspects of living that could be defined as a ‘bad habit’ by different people in different situations. This fact correlates to a large breadth of potential data that can be obtained via user research; this broad scope may lead to project challenges during design iteration. 
+* User research has potential to invade a sensitive subject area – as mentioned in the domain research section, people may feel uncomfortable sharing information about their bad habits, especially if their habits concern sensitive topics (Ong, A. D. & Weiss, D. J., 2000). This factor will need to be addressed when designing user-research methods: e.g. interview questions should be carefully constructed to avoid digging too deep into sensitive subject areas.
+
+## Options
+The options analysis looks at the relevant opportunities and risks associated with designing and developing the proposed Bad Habits Battle Royale application.
+* Scoping prototype size – opportunity to create an appropriate prototype that fits testing needs; risk to create a prototype that tries to test to much in one go.
+* Appropriate design and research approach – opportunity to find relevant research that informs design decisions moving forward; risk of spending too much time looking into research that is not as relevant to Bad Habits Battle Royale, leading to an incorrect design approach.
+* Help resolve social stigmas – opportunity to allow users to open up about sensitive behavioural traits using accountable anonymity; risk of asking users to share too much information and unintentionally turning them away from the application.
+
+## Responses
+* Considering the potential reactions different users may have to the Bad Habits Battle Royale application is crucial when thinking about potential design considerations.
+* Potential positive response – users may be thankful of the opportunity the application provides to share their bad habits and behaviour change process with others in a similar situation.
+Potential negative response – gamifying the behaviour change process could be interpreted negatively by some users; the validity of the application and its potential for success may come under fire because of this gamification.
+
+To summarise, Team FoDoJoHo believes strongly that our skills can be brought together to effectively work within the ‘changing behaviours’ domain, however we also understand that there will be difficulties bringing together different perspectives on the topic (within and outside of the group) and applying these in a way that allows for the group to continually sustain a unanimous point of view; staying on the same page throughout each iteration of the project. FoDoJoHo looks forward to addressing the strengths, challenges, options and responses addressed above throughout the remaining duration of the semester.
+
+# References
