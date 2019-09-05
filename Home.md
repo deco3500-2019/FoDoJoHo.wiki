@@ -109,6 +109,8 @@ The team can learn from the existing solutions and how they are approaching a si
 
 From the same article it was found that Habitshare archives a similar objective where the user is connected to their “friends” and they are in the journey together. This goes back to the theory of honesty and anonymity where users are more comfortable and honest when there is a greater degree of anonymity. Unlike the aforementioned examples Bad Habit Battle Royale will target these social factors[].
 
+Streaks is put into the category of habit managing and tracking. The key feature about this is having a streak of doing/ not doing and activity. However, it also doesn’t any features to enforce better habit formation. According to our research, it takes up-to six months to break a bad habit, however, it is much faster to form a new one. This is one area bad habit battle royale differs.
+
 Overall, the existing solutions aren’t bad by any means, however, their focus is more individual, whereas, we are focusing on the social part aspect of better habit formation
 
 ## Work Breakdown 
