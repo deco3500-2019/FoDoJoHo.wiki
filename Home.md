@@ -100,3 +100,23 @@ https://www.igeeksblog.com/best-habit-tracking-iphone-ipad-apps/
 <img src="https://github.com/deco3500-2019/FoDoJoHo/blob/master/images/Tally.jpeg" alt="Tally App" height="300px">
 
 https://appadvice.com/app/qtally-a-better-tally-counter/1111926262
+
+
+These are some of the apps are in a similar relm to our concept, however, that are merely a form of habit tracking applications and do not enforce the development of better and/or more life changing habits. 
+
+We can learn from the existing solutions and how they are approaching a similar market, and what successes and failures they have had. For example, according to an article in Time magazine, the _Tally app_ is a > “anything tracker” []. This is very vague and it is a that is best represented as the popular quote “Jack of trades, Master of none”. This is where we want to differ and focus on mastering the techniques to help people better their habits.
+
+From the same article we found that _Habitshare_ does a similar thing where the user is connected to their “friends” and they are in the journey together. This goes back to the theory of honesty and anonymity where users are more comfortable and honest when there is a greater degree of anonymity.[]
+
+Overall, the existing solutions aren’t bad by any means, however, their focus is more individual, whereas, we are focusing on the social part aspect of better habit formation
+
+## Work Breakdown 
+
+| Timeframe  | Task | Status |
+| ------------- | ------------- | ------------- |
+| Week 1-5   | Ideation/ Team Contract  | Complete  |
+| Week 6-7  | Pitch/ Proposal  | Complete  |
+| Week 8 | Market /Audience research/ initial requirements| In progress |
+| Week 9-10 | Visual Design Validation / Iterate on requirements / LoFi prototype testing  |  |
+| Week 11-12  | Iteration / evaluation  |  |
+| Week 13  | Final Prototype complete  |  |
