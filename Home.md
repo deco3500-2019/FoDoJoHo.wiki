@@ -69,3 +69,34 @@ Technologically:
  * In possession of a smartphone 
  * willing to make use of smartphones to improve the situation 
 
+## Existing Solutions 
+
+### Duolingo
+
+<img src="https://github.com/deco3500-2019/FoDoJoHo/blob/master/images/duolingo.png" alt="Duolingo App" height="300px">
+
+https://www.theverge.com/2018/4/9/17216732/duolingo-crown-levels-advanced-difficulty-app-update
+
+### Forest
+
+<img src="https://github.com/deco3500-2019/FoDoJoHo/blob/master/images/forest.jpg" alt="Forest App" height="300px">
+
+https://mobilesyrup.com/2018/12/08/forest-app-help-focus-review/
+
+### Streaks 
+
+<img src="https://github.com/deco3500-2019/FoDoJoHo/blob/master/images/streaks.jpeg" alt="Streaks App" height="300px">
+
+https://www.macstories.net/reviews/streaks-3-review/
+
+### Habitshare
+ 
+<img src="https://github.com/deco3500-2019/FoDoJoHo/blob/master/images/habitshare.jpg" alt="Habitshare App" height="300px">
+
+https://www.igeeksblog.com/best-habit-tracking-iphone-ipad-apps/
+
+### Tally 
+
+<img src="https://github.com/deco3500-2019/FoDoJoHo/blob/master/images/Tally.jpeg" alt="Tally App" height="300px">
+
+https://appadvice.com/app/qtally-a-better-tally-counter/1111926262
