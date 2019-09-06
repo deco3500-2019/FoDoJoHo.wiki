@@ -6,6 +6,8 @@ This wiki page contains information on Team FoDoJoHo’s proposal for the habit 
 # Domain & Problem Space
 The chosen problem for FoDoJoHo is ‘changing behaviours’, specifically looking directly at ‘bad’ habitual behaviour. The team has decided to target more of the benign bad habits such as poor eating health or an irregular sleep schedule as these habits are less serious and will be easier to address sensitivity wise in a social context. People are having a hard time trying to get rid of their benign bad habits but changing habits does not happen overnight and people are easily tempted to get back into the old habits. The problem is how can we induct behaviour change through a competitive and dynamic social environment. 
 
+***
+
 # Domain Research
 In an effort to properly understand existing work in the domain space, a preliminary background research has been conducted. This domain research looks into key areas that will be relevant for the Bad Habits Battle Royale application including time and addiction theory, motivation and anonymity and honesty.
 
@@ -25,8 +27,12 @@ Another common technique used in therapy is to promote solidarity through the sh
 ## Anonymity and Honesty
 The anonymity of the user may play a strong role in keeping them accountable and honest in a competitive, largely anonymous setting. A report by researchers from two notable Californian universities [8] found that, in a sample size of 155 undergraduate students, 25% confessed to a negative behaviour under confidentiality, but 75% confessed under complete anonymity - this report then proposes that anonymity and confidentiality should not be seen as interchangeable - anonymity may in fact result in more honesty for specific demographics. Alcoholics Anonymous also relies on a level of anonymity in order to promote honesty [9] - arguing that the anonymity removes the social stigmas related to members, encourages them to be more honest by promoting individualism, and holds additional spiritual significance that can aid in addiction treatment. These two reports suggest that striking the right balance of anonymity in an application may actually be beneficial towards promoting honesty in a small social group.
 
+***
+
 # Design Opportunity
 The biggest space for a design implementation drawn from the insights derived in the domain research is that the habitual change process takes a long time, and this can be difficult to do just as an individual. This gives the design opportunity of creating a social, fun, interesting application that makes the longer habitual change process feel to be a lot shorter. This is mainly focussed around the use of a variety of incentives and creating an encouraging atmosphere for people to get rid of bad habits. By creating an environment where people are encouraged to practice self-control, this could lead to a positive feedback loop for people to get rid of bad habits. There is also an opportunity to use different incentives to draw users into the application - the definition of an incentive is very different per user, here we are trying to make use of both intrinsic and extrinsic incentives to help develop each user’s inner self-growth along with external positive reinforcement from the application’s community.
+
+***
 
 # Concept
 Stemming from the key design opportunity of creating a fun, interesting way to change behaviours (making the long psychological change seem shorter), FoDoJoHo is proposing the Bad Habits Battle Royale application. Bad Habits Battle Royale utilises the popular video game genre of the ‘Battle Royale’ to help users slowly change their self-defined bad habits overtime. Similarly to a battle royale game, users will be placed in a virtual room with other users who are also experiencing the similar bad habit – this set of users will then compete against each other to see who can abstain from doing the bad habit. Each game will have a predefined round time (days to weeks) – if a user performs the bad habit before the end of the round they will ‘lose’; if a user does not perform the bad habit before the end of the round or lasts longer than the other users the will ‘win’. Each game a user partakes in will help them subconsciously practice self-control by restraining from performing their bad habit; each game a user plays helps them strive further away from their bad habit regardless of whether they technically win or lose.
@@ -55,6 +61,8 @@ The target audience for Bad Habits Battle Royale has been psychographically defi
 ### Technologically: 
 * In possession of a smartphone,
 * Willing to make use of smartphones to improve the situation;
+
+***
 
 # Existing Solutions
 
@@ -98,6 +106,8 @@ Image Source: https://www.igeeksblog.com/best-habit-tracking-iphone-ipad-apps/
 
 Image Source: https://appadvice.com/app/qtally-a-better-tally-counter/1111926262
 
+***
+
 # Work Breakdown
 
 | Timeframe  | Task | Status |
@@ -108,6 +118,8 @@ Image Source: https://appadvice.com/app/qtally-a-better-tally-counter/1111926262
 | Week 9-10 | Visual Design Validation / Iterate on requirements / LoFi prototype testing  |  |
 | Week 11-12  | Iteration / evaluation  |  |
 | Week 13  | Final Prototype complete  |  |
+
+***
 
 # Team Introduction
 As a means of team discovery, each member of Team FoDoJoHo has completed an individual reflection below – this reflection details individual strengths and weaknesses while also considering the aspirations of each team member for the course and Bad Habits Battle Royale project.
@@ -123,6 +135,8 @@ As an IT software design student, I have completed courses that had me the abili
 
 ## Fardeen Rashid – Bachelor of IT, User-experience Design
 As a student and tutor of IT UX design. I have been exposed to a plethora of design workshops and skills. This has allowed me to better develop my own skills. I am currently tutoring DECO7140 and DECO1800, I believe this is a great way of reenforcing the knowledge I learnt in first year of university. I am also currently in a work experience program with the customer experience team Department of Transport and Main Roads (TMR), specialising in the user Interaction and user experience side. I enjoy doing entrepreneurship and startup related events. I work closely with the UQ Ideahub team ,specially running events like weekend of startups. I recently did the Singapore Startup program where I was  paired with a social enterprise startup and we had to develop a product. Hence I am not new to this field. I am great at working under pressure and deliver what is needed. However, I also have flaws, I need to work on my time management skills and spreading out work to make it easier on me. I am working on making myself better this semester and I most certainly believe that this wide set of experiences, skills and knowledge will help me and our team to achieve greatness.
+
+***
 
 # SCORE Analysis
 As discussed above, Team FoDoJoHo has a wide breadth of individual skills, strengths and project aspirations – to bring all of these varying factors a SCORE analysis has been conducted below. This analysis aims to address where FoDoJoHo can excel both inside and outside of the chosen Bad Habits Battle Royale project while also considering the different challenges that the team will face.
