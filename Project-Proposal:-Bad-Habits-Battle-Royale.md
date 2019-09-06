@@ -82,34 +82,45 @@ To summarise, Team FoDoJoHo believes strongly that our skills can be brought tog
 
 # References
 [1]
+
 K. A. Urbanoski and T. C. Wild, “Assessing self-determined motivation for addiction treatment: Validity of the Treatment Entry Questionnaire,” Journal of Substance Abuse Treatment, vol. 43, no. 1, pp. 70–79, Jul. 2012.
 
 [2]
+
 M. Gossop, D. Stewart, and J. Marsden, “Attendance at Narcotics Anonymous and Alcoholics Anonymous meetings, frequency of attendance and substance use outcomes after residential treatment for drug dependence: a 5-year follow-up study,” Addiction, vol. 103, no. 1, pp. 119–125, Jan. 2008.
 
 [3]
+
 R. Chenhall, Benelong’s Haven: recovery from alcohol and drug use within an Aboriginal Australian residential treatment centre. Carlton, Vic.: Melbourne University Publishing, 2007.
 
 [4]
+
 L. Anne, “BetterPoints: Motivating behaviour change using technology-driven incentivisation,” Front. Public Health, vol. 4, 2016.
 
 [5]
+
 S. L. Colles and A. C. Hoek, “Changing habits: Strategies for successful behaviour change incorporating neurological, psychological and sociological perspectives,” Obesity Research & Clinical Practice, vol. 5, pp. 55–56, Oct. 2011.
 
 [6]
+
 J. Prasko, P. Mozny, M. Novotny, M. Slepecky, and J. Vyskocilova, “Self-reflection in cognitive behavioural therapy and supervision,” Biomed Pap Med Fac Univ Palacky Olomouc Czech Repub, vol. 156, no. 4, pp. 377–384, Dec. 2012.
 
 [7]
+
 H. Song, J. Kim, K. E. Tenzek, and K. M. Lee, “The effects of competition and competitiveness upon intrinsic motivation in exergames,” Computers in Human Behavior, vol. 29, no. 4, pp. 1702–1708, Jul. 2013.
 
 [8]
+
 A. D. Ong and D. J. Welss, “The impact of anonymity on responses to sensitive questions,” Journal of Applied Social Psychology, pp. 1691–1708, 2000.
 
 [9]
+
 “The importance of anonymity in AA.” Alcoholics Anonymous.
 
 [10]
+
 “The Twelve Steps of AA.” Alcoholics Anonymous, 09-May-2019.
 
 [11]
+
 P. Boyle, “Why people’s power can win,” Green Left Weekly, no. 1036, p. 3, Dec. 2014.
