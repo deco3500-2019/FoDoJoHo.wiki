@@ -57,6 +57,8 @@ It is hoped that the prototyping process will act as the primary method of disco
 
 ## Target Audience 
 
+The target audiences defined are very diverse since we are aiming for a wide range of people instead of a specific range or group of people. People from all walks of life will experience the need for change of behaviour and cultivate better habits. Our aim is to accommodate those people regardless of their age and background. Thus, our target users are mainly defined using their characteristics and  how they interact with technology. Following are the two ways of defining our target users. 
+
 The target audiences defined are … 
  Characteristically: 
  * Addicted to certain bad habits
