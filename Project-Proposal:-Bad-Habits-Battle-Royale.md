@@ -197,6 +197,3 @@ A. D. Ong and D. J. Welss, “The impact of anonymity on responses to sensitive 
 
 “The Twelve Steps of AA.” Alcoholics Anonymous, 09-May-2019.
 
-[11]
-
-P. Boyle, “Why people’s power can win,” Green Left Weekly, no. 1036, p. 3, Dec. 2014.
