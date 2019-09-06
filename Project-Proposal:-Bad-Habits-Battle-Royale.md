@@ -110,6 +110,8 @@ Image Source: https://appadvice.com/app/qtally-a-better-tally-counter/1111926262
 
 # Work Breakdown
 
+Due to the time orientated nature of this project, FoDoJoHo has developed a plan for the future breakdown of work. A summary tabulation of this plan has been included below for reference. One of the most important areas for FoDoJoHo moving forward is user discovery - as highlighted in the concept section of this proposal there are still quite a few unknowns that will need to be tested in order to produce a proof-of-concept prototype that most accurately reflects the target user's mental models. With this in mind, FoDoJoHo's iteration of design and prototype testing will be especially important for the success of the project. For each prototype the team will allow for ample testing time to make sure enough results are obtained for concept iteration. 
+
 | Timeframe  | Task | Status |
 | ------------- | ------------- | ------------- |
 | Week 1-5   | Ideation/ Team Contract  | Complete  |
@@ -118,6 +120,8 @@ Image Source: https://appadvice.com/app/qtally-a-better-tally-counter/1111926262
 | Week 9-10 | Visual Design Validation / Iterate on requirements / LoFi prototype testing  |  |
 | Week 11-12  | Iteration / evaluation  |  |
 | Week 13  | Final Prototype complete  |  |
+
+One specific aspect that FoDoJoHo is specifically interested in looking into regards the triggers of specific bad habits. As mentioned in the domain research, identifying the trigger of a bad habit is one way of overcoming the problem (once this is known the user will be able to conciously rectify the problem). It would be really interesting here to use a cultural probe (in the form of a diary or disposable camera) in which users are asked to take note of their surrounding environment each time the habit triggers. This discovery method may reveal insightful information into the different triggers for different bad habits.
 
 ***
 
@@ -177,6 +181,8 @@ The options analysis looks at the relevant opportunities and risks associated wi
 Potential negative response – gamifying the behaviour change process could be interpreted negatively by some users; the validity of the application and its potential for success may come under fire because of this gamification.
 
 To summarise, Team FoDoJoHo believes strongly that our skills can be brought together to effectively work within the ‘changing behaviours’ domain, however we also understand that there will be difficulties bringing together different perspectives on the topic (within and outside of the group) and applying these in a way that allows for the group to continually sustain a unanimous point of view; staying on the same page throughout each iteration of the project. FoDoJoHo looks forward to addressing the strengths, challenges, options and responses addressed above throughout the remaining duration of the semester.
+
+***
 
 # References
 [1]
