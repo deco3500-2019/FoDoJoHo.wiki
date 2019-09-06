@@ -112,6 +112,10 @@ Image Source: https://appadvice.com/app/qtally-a-better-tally-counter/1111926262
 
 Due to the time orientated nature of this project, FoDoJoHo has developed a plan for the future breakdown of work. A summary tabulation of this plan has been included below for reference. One of the most important areas for FoDoJoHo moving forward is user discovery - as highlighted in the concept section of this proposal there are still quite a few unknowns that will need to be tested in order to produce a proof-of-concept prototype that most accurately reflects the target user's mental models. With this in mind, FoDoJoHo's iteration of design and prototype testing will be especially important for the success of the project. For each prototype the team will allow for ample testing time to make sure enough results are obtained for concept iteration. 
 
+One specific aspect that FoDoJoHo is specifically interested in looking into regards the triggers of specific bad habits. As mentioned in the domain research, identifying the trigger of a bad habit is one way of overcoming the problem (once this is known the user will be able to conciously rectify the problem). It would be really interesting here to use a cultural probe (in the form of a diary or disposable camera) in which users are asked to take note of their surrounding environment each time the habit triggers. This discovery method may reveal insightful information into the different triggers for different bad habits
+
+## Semester Breakdown
+
 | Timeframe  | Task | Status |
 | ------------- | ------------- | ------------- |
 | Week 1-5   | Ideation/ Team Contract  | Complete  |
@@ -121,7 +125,6 @@ Due to the time orientated nature of this project, FoDoJoHo has developed a plan
 | Week 11-12  | Iteration / evaluation  |  |
 | Week 13  | Final Prototype complete  |  |
 
-One specific aspect that FoDoJoHo is specifically interested in looking into regards the triggers of specific bad habits. As mentioned in the domain research, identifying the trigger of a bad habit is one way of overcoming the problem (once this is known the user will be able to conciously rectify the problem). It would be really interesting here to use a cultural probe (in the form of a diary or disposable camera) in which users are asked to take note of their surrounding environment each time the habit triggers. This discovery method may reveal insightful information into the different triggers for different bad habits.
 
 ***
 
