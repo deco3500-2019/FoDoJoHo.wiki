@@ -8,14 +8,17 @@ The chosen problem for FoDoJoHo is ‘changing behaviours’, specifically looki
 In an effort to properly understand existing work in the domain space, a preliminary background research has been conducted. This domain research looks into key areas that will be relevant for the Bad Habits Battle Royale application including time and addiction theory, motivation and anonymity and honesty.
 
 ## Time, Addiction and Therapy
+Understanding time, addiction and therapy is integral to the success of the Bad Habits Battle Royale system, these components will help define how the core application is designed. The Australian and New Zealand Obesity Society described the time it took for a habit to be broken as anywhere between 3-6 months [5]. Similar treatment programs focused on narcotics and alcohol last more variable times - some last between 2-5, 6-12 and 13-52 weeks, though a study on the attendance and effectiveness of drug dependency programs emphasised the effectiveness of consistent attendance, as well as the effectiveness of follow-up programs. This study saw a strong correlation between weekly attendance and abstinence, and sporadic attendance and no attendance did not correlate with abstinence. As such, in an application that aims to target benign addictions, promoting consistency and frequent check-ins over at least a month should be prioritised [2].
 
 ## Motivation
+
 
 ## Goals and Techniques of Therapy
 
 ## Anonymity and Honesty
 
 # Design Opportunity
+The biggest space for a design implementation drawn from the insights derived in the domain research is that the habitual change process takes a long time, and this can be difficult to do just as an individual. This gives the design opportunity of creating a social, fun, interesting application that makes the longer habitual change process feel to be a lot shorter. This is mainly focussed around the use of a variety of incentives and creating an encouraging atmosphere for people to get rid of bad habits. By creating an environment where people are encouraged to practice self-control, this could lead to a positive feedback loop for people to get rid of bad habits. There is also an opportunity to use different incentives to draw users into the application - the definition of an incentive is very different per user, here we are trying to make use of both intrinsic and extrinsic incentives to help develop each user’s inner self-growth along with external positive reinforcement from the application’s community.
 
 # Concept
 
@@ -24,6 +27,15 @@ In an effort to properly understand existing work in the domain space, a prelimi
 # Existing Solutions
 
 # Work Breakdown
+
+| Timeframe  | Task | Status |
+| ------------- | ------------- | ------------- |
+| Week 1-5   | Ideation/ Team Contract  | Complete  |
+| Week 6-7  | Pitch/ Proposal  | Complete  |
+| Week 8 | Market /Audience research/ initial requirements| In progress |
+| Week 9-10 | Visual Design Validation / Iterate on requirements / LoFi prototype testing  |  |
+| Week 11-12  | Iteration / evaluation  |  |
+| Week 13  | Final Prototype complete  |  |
 
 # Team Introduction
 As a means of team discovery, each member of Team FoDoJoHo has completed an individual reflection below – this reflection details individual strengths and weaknesses while also considering the aspirations of each team member for the course and Bad Habits Battle Royale project.
