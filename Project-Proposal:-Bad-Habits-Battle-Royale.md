@@ -1,3 +1,6 @@
+# Introduction
+This wiki page contains information on Team FoDoJoHo’s proposal for the habit changing application Bad Habits Battle Royale. This application will be exploring the domain of ‘changing behaviours’ and hopes to reach audiences who otherwise would not feel comfortable beginning the long psychological journey of replacing a habitual behaviour. Through this problem space exploration, FoDoJoHo hopes to produce an application that utilises social interactivity to foster behaviour change in a fun and interesting way.
+
 # Domain & Problem Space
 
 # Domain Research
