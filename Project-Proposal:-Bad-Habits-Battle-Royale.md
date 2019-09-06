@@ -5,6 +5,15 @@ This wiki page contains information on Team FoDoJoHo’s proposal for the habit 
 The chosen problem for FoDoJoHo is ‘changing behaviours’, specifically looking directly at ‘bad’ habitual behaviour. The team has decided to target more of the benign bad habits such as poor eating health or an irregular sleep schedule as these habits are less serious and will be easier to address sensitivity wise in a social context. People are having a hard time trying to get rid of their benign bad habits but changing habits does not happen overnight and people are easily tempted to get back into the old habits. The problem is how can we induct behaviour change through a competitive and dynamic social environment. 
 
 # Domain Research
+In an effort to properly understand existing work in the domain space, a preliminary background research has been conducted. This domain research looks into key areas that will be relevant for the Bad Habits Battle Royale application including time and addiction theory, motivation and anonymity and honesty.
+
+## Time, Addiction and Therapy
+
+## Motivation
+
+## Goals and Techniques of Therapy
+
+## Anonymity and Honesty
 
 # Design Opportunity
 
@@ -72,3 +81,25 @@ Potential negative response – gamifying the behaviour change process could be 
 To summarise, Team FoDoJoHo believes strongly that our skills can be brought together to effectively work within the ‘changing behaviours’ domain, however we also understand that there will be difficulties bringing together different perspectives on the topic (within and outside of the group) and applying these in a way that allows for the group to continually sustain a unanimous point of view; staying on the same page throughout each iteration of the project. FoDoJoHo looks forward to addressing the strengths, challenges, options and responses addressed above throughout the remaining duration of the semester.
 
 # References
+<div style="text-alight: right"> [1] </div>
+K. A. Urbanoski and T. C. Wild, “Assessing self-determined motivation for addiction treatment: Validity of the Treatment Entry Questionnaire,” Journal of Substance Abuse Treatment, vol. 43, no. 1, pp. 70–79, Jul. 2012.
+[2]
+M. Gossop, D. Stewart, and J. Marsden, “Attendance at Narcotics Anonymous and Alcoholics Anonymous meetings, frequency of attendance and substance use outcomes after residential treatment for drug dependence: a 5-year follow-up study,” Addiction, vol. 103, no. 1, pp. 119–125, Jan. 2008.
+[3]
+R. Chenhall, Benelong’s Haven: recovery from alcohol and drug use within an Aboriginal Australian residential treatment centre. Carlton, Vic.: Melbourne University Publishing, 2007.
+[4]
+L. Anne, “BetterPoints: Motivating behaviour change using technology-driven incentivisation,” Front. Public Health, vol. 4, 2016.
+[5]
+S. L. Colles and A. C. Hoek, “Changing habits: Strategies for successful behaviour change incorporating neurological, psychological and sociological perspectives,” Obesity Research & Clinical Practice, vol. 5, pp. 55–56, Oct. 2011.
+[6]
+J. Prasko, P. Mozny, M. Novotny, M. Slepecky, and J. Vyskocilova, “Self-reflection in cognitive behavioural therapy and supervision,” Biomed Pap Med Fac Univ Palacky Olomouc Czech Repub, vol. 156, no. 4, pp. 377–384, Dec. 2012.
+[7]
+H. Song, J. Kim, K. E. Tenzek, and K. M. Lee, “The effects of competition and competitiveness upon intrinsic motivation in exergames,” Computers in Human Behavior, vol. 29, no. 4, pp. 1702–1708, Jul. 2013.
+[8]
+A. D. Ong and D. J. Welss, “The impact of anonymity on responses to sensitive questions,” Journal of Applied Social Psychology, pp. 1691–1708, 2000.
+[9]
+“The importance of anonymity in AA.” Alcoholics Anonymous.
+[10]
+“The Twelve Steps of AA.” Alcoholics Anonymous, 09-May-2019.
+[11]
+P. Boyle, “Why people’s power can win,” Green Left Weekly, no. 1036, p. 3, Dec. 2014.
