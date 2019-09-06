@@ -45,10 +45,50 @@ The target audience for Bad Habits Battle Royale has been psychographically defi
 * Enjoy the idea of a positive social environment;
 
 ### Technologically: 
-In possession of a smartphone,
-willing to make use of smartphones to improve the situation;
+* In possession of a smartphone,
+* Willing to make use of smartphones to improve the situation;
 
 # Existing Solutions
+### Duolingo
+
+<img src="https://github.com/deco3500-2019/FoDoJoHo/blob/master/images/duolingo.png" alt="Duolingo App" height="300px">
+
+https://www.theverge.com/2018/4/9/17216732/duolingo-crown-levels-advanced-difficulty-app-update
+
+### Forest
+
+<img src="https://github.com/deco3500-2019/FoDoJoHo/blob/master/images/forest.jpg" alt="Forest App" height="300px">
+
+https://mobilesyrup.com/2018/12/08/forest-app-help-focus-review/
+
+### Streaks 
+
+<img src="https://github.com/deco3500-2019/FoDoJoHo/blob/master/images/streaks.jpeg" alt="Streaks App" height="300px">
+
+https://www.macstories.net/reviews/streaks-3-review/
+
+### Habitshare
+ 
+<img src="https://github.com/deco3500-2019/FoDoJoHo/blob/master/images/habitshare.jpg" alt="Habitshare App" height="300px">
+
+https://www.igeeksblog.com/best-habit-tracking-iphone-ipad-apps/
+
+### Tally 
+
+<img src="https://github.com/deco3500-2019/FoDoJoHo/blob/master/images/Tally.jpeg" alt="Tally App" height="300px">
+
+https://appadvice.com/app/qtally-a-better-tally-counter/1111926262
+
+
+These are some of the apps are in a similar relm to this concept, however, they are merely a form of habit tracking applications and do not enforce the development of better and/or more life changing habits. 
+
+The team can learn from the existing solutions and how they are approaching a similar market, and what successes and failures they have had. For example, according to an article in Time magazine, the Tally app is a “anything tracker” []. This is very vague and it is a that is best represented as the popular quote “Jack of trades, Master of none”. This is where FoDoJoHo wants to differ and focus on mastering the techniques to help people better their habits.
+
+From the same article it was found that Habitshare archives a similar objective where the user is connected to their “friends” and they are in the journey together. This goes back to the theory of honesty and anonymity where users are more comfortable and honest when there is a greater degree of anonymity. Unlike the aforementioned examples Bad Habit Battle Royale will target these social factors[].
+
+Streaks is put into the category of habit managing and tracking. The key feature about this is having a streak of doing/ not doing and activity. However, it also doesn’t any features to enforce better habit formation. According to our research, it takes up-to six months to break a bad habit, however, it is much faster to form a new one. This is one area bad habit battle royale differs.
+
+Overall, the existing solutions aren’t bad by any means, however, their focus is more individual, whereas, we are focusing on the social part aspect of better habit formation
 
 # Work Breakdown
 
