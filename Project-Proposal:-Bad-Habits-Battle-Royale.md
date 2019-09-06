@@ -50,7 +50,7 @@ The target audience for Bad Habits Battle Royale has been psychographically defi
 
 # Existing Solutions
 
-These are some of the applications are in a similar realm to this concept, however, they are merely a form of habit tracking applications and do not enforce the development of better and/or more life changing habits. A screenshot of each of the mentioned applications has been included below for reference.
+Duolingo, Forest, Streaks, Tally and Habitshare are just some of the applications in the similar realm to this concept, however, they are merely a form of habit tracking applications and do not enforce the development of better and/or more life changing habits. A screenshot of each of the mentioned applications has been included below for reference.
 
 The team can learn from the existing solutions and how they are approaching a similar market, and what successes and failures they have had. For example, according to an article in Time magazine, the Tally app is an “anything tracker” []. This is very vague and it is a that is best represented as the popular quote “Jack of trades, Master of none”. This is where FoDoJoHo wants to differ and focus on mastering the techniques to help people better their habits.
 
