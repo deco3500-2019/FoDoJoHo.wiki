@@ -23,6 +23,19 @@ The biggest space for a design implementation drawn from the insights derived in
 # Concept
 
 ## Target Audience
+The target audience for Bad Habits Battle Royale has been psychographically defined - rather than aiming for a specific demographic of individuals FoDoJoHo is aiming for anyone who wishes to change a habitual behaviour. People from all walks of life will experience the need for change of behaviour and cultivate better habits. Our aim is to accommodate those people regardless of their age and background. Thus, our target users are mainly defined using their characteristics and  how they interact with technology. Following are the two ways of defining our target users. These users can be defined:
+
+### Characteristically
+* Addicted to certain bad habits,
+* Do not understand that they need help,
+* Understand they need help but never reached out,
+* Understand they need help and reached out,
+* Need external help to get rid of bad habits,
+* Enjoy the idea of a positive social environment;
+
+### Technologically: 
+In possession of a smartphone,
+willing to make use of smartphones to improve the situation;
 
 # Existing Solutions
 
