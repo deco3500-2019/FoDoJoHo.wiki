@@ -81,8 +81,8 @@ Potential negative response – gamifying the behaviour change process could be 
 To summarise, Team FoDoJoHo believes strongly that our skills can be brought together to effectively work within the ‘changing behaviours’ domain, however we also understand that there will be difficulties bringing together different perspectives on the topic (within and outside of the group) and applying these in a way that allows for the group to continually sustain a unanimous point of view; staying on the same page throughout each iteration of the project. FoDoJoHo looks forward to addressing the strengths, challenges, options and responses addressed above throughout the remaining duration of the semester.
 
 # References
-<div style="text-alight: right"> [1] </div>
-K. A. Urbanoski and T. C. Wild, “Assessing self-determined motivation for addiction treatment: Validity of the Treatment Entry Questionnaire,” Journal of Substance Abuse Treatment, vol. 43, no. 1, pp. 70–79, Jul. 2012.
+<div style="text-alight: right;"> [1] </div>
+K. A. Urbanoski and T. C. Wild, “Assessing self-determined motivation for addiction treatment: Validity of the Treatment Entry Questionnaire,” Journal of Substance Abuse Treatment, vol. 43, no. 1, pp. 70–79, Jul. 2012.  
 [2]
 M. Gossop, D. Stewart, and J. Marsden, “Attendance at Narcotics Anonymous and Alcoholics Anonymous meetings, frequency of attendance and substance use outcomes after residential treatment for drug dependence: a 5-year follow-up study,” Addiction, vol. 103, no. 1, pp. 119–125, Jan. 2008.
 [3]
