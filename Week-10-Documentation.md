@@ -16,5 +16,3 @@ The team chose to use Adobe XD and web languages for these prototypes due to bei
 This week's actions also encompass the mid-semester break:
 - Justin & Howard: design core BHBR screens (lobby, journal, profile), design core UI scheme (colours, layout, etc)
 - Joseph & Fardeen: setup UQZone, develop basic lobby functionality (view lobbies -> player lists on click, add lobbies), integrate with MySQL database
-
-- Started Adobe XD and tech prototype (go in depth here)
