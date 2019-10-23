@@ -8,9 +8,10 @@
 ***
 ## Overview Breakdown
 This week marked the return of our cultural probes and the team used part of our workshop session to talk about our individual findings. 
-<img src="https://i.imgur.com/6UlmhUx.jpg" alt="drawing" width="200"/>
-![Cultural Probes](https://i.imgur.com/6UlmhUx.jpg =200x)
-![Cultural Probe Extract](https://i.imgur.com/5RfKe60.png =200x)
+<img src="https://i.imgur.com/6UlmhUx.jpg" alt="Cultural Probes" height="400"/>
+<img src="https://i.imgur.com/5RfKe60.png" alt="Cultural Probe Extract" height="400"/>
+![Cultural Probes](https://i.imgur.com/6UlmhUx.jpg)
+![Cultural Probe Extract](https://i.imgur.com/5RfKe60.png)
 
 Due to varying deployment times a few of the probes were still being finished by our participants however from the collected probes and interviews the following insights were derived:
 
