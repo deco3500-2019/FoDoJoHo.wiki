@@ -25,7 +25,7 @@ The screen-flow brought forward the following ideas for the application:
 - Adding a journal page may allow for habit reflection and trigger identification (similar to the cultural probe)
 - Interview responses support initial research surrounding accountable anonymity - this feature will be pushed into prototyping.  
 
-This screen folow and the above ideas will be utilised in the base design of FoDoJoHo's prototypes in the upcoming weeks.  
+This initial screen-flow design and the above ideas will be utilised in the base design of FoDoJoHo's prototypes in the upcoming weeks.  
 
 To compliment the user research, an [academic research document](https://drive.google.com/open?id=1U2ie3CklDC6Lk-bbt1jonsDp5QlGjDf1KyMFUsWyWTE) was created for any additional non-user related research. This document would be used to house all research conducted outside of our design proposal report.
 
