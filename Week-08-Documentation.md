@@ -4,6 +4,8 @@ Welcome to FoDoJoHo's documentation! To simplify your journey through our docume
 - Overview Breakdown - a breakdown of the above summary including relevant images, files, etc.
 - Week Actions - a list of the tasks that our team pledged to complete by the following week (more specifically our next Thursday workshop session)
 
+***
+
 # Design Process So Far
 To best inform our concept in early stages of our design process, Team FoDoJoHo created a [Design Proposal](https://github.com/deco3500-2019/FoDoJoHo/wiki/Proposal) report to further understand the specifics of the 'changing behaviours' domain that we had chosen to work within. The report's academic domain research shared insights into habitual change and how this process takes a relatively long time due to the structure of psychological pathways in the brain - this insight (along with others included within the report) lead to the key design opportunity of creating a system that makes this long habitual change process seem shorter. From this, we proposed the idea of 'Bad Habits Battle Royale' - an application that gamifies the process of fixing a habit in an effort to make it feel shorter for users. This design proposal report also includes an existing systems breakdown, future work plan and SCORE analysis of the project that offered different design directions for the team moving forward.
 
