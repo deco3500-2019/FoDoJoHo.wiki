@@ -26,5 +26,7 @@ Looking at the points made above, it was clear to the team that we had a lot of 
 
 From here we constructed an skeleton [transcript](https://drive.google.com/open?id=1_1Lj_R_cPTA2Il8B6KMwnjab9WSed5Af) for a semi-open interview and a [cultural probe](https://drive.google.com/open?id=1jYAFdOnmTdg5ibPgYhEUqJADLk3JXdva) that would be used in combination to help gather the required insight. The cultural probe takes the form of a 'habit tracking booklet' in which users are asked to record their state of mind each time they engage in their chosen bad habit (detailed in the interviews). To keep it simple, the probe asks users to write any three words that reflect what they are doing/feeling/thinking when the bad habit triggers. Users can optionally also draw an image to better reflect the trigger.
 
-# Week Actions
-These probes were deployed for a week-long period to 2-3 people per team member. These probes will be collected and analysed in the following week. It was decided that the additional academic research would be post-poned to a later week.
+***
+## Week Actions
+- Deploy cultural probes (1 week period, 2-3 people each)
+- Academic research (finding 1 additional paper each); competition - Justin, Howard, promoting better habits - Fardeen, Joseph
