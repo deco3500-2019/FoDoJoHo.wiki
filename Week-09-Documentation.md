@@ -23,6 +23,7 @@ The team used these insights to begin to think of features that would help facil
 The screen-storm brought forward the following ideas for the application:
 - Adding a journal page may allow for habit reflection and trigger identification (similar to the cultural probe)
 - Interview responses support initial research surrounding accountable anonymity - this feature will be pushed into prototyping
+In addition to this, the screen-storming session gave the team a good starting point for prototyping in future weeks.
 To compliment the user research, an [academic research document](https://drive.google.com/open?id=1U2ie3CklDC6Lk-bbt1jonsDp5QlGjDf1KyMFUsWyWTE) was created for any additional non-user related research. This document would be used to house all research conducted outside of our design proposal report.
 
 ***
