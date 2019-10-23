@@ -10,7 +10,21 @@ To best inform our concept in early stages of our design process, Team FoDoJoHo 
 
 ***
 ## Overview Breakdown
-- Discussion of feedback
-- Areas of discovery still needing to be discovered
-- Best steps forward
-- Interview + Cultural probe construction + deployment [interview transcript](https://drive.google.com/open?id=1_1Lj_R_cPTA2Il8B6KMwnjab9WSed5Af)
+Week 8 for FoDoJoHo consisted of revisiting our proposal pitch feedback, addressing the points that we felt we did not completely address in the proposal report and deciding on the next steps of action. In our eyes, the key points we needed to look into from the [proposal pitch feedback](https://drive.google.com/open?id=1oSX81G3eU6EP7s6P-h8QfIfYeGNfL4Yx) are as follows:
+- Looking into other rewards systems rather than a monetary one
+- Accountable anonymity: finding out exactly how much information a user would share (and with who)
+- How will the application help users identify their habit triggers?
+- Focusing on 'better' habits rather than 'bad' habits
+
+In addition to these areas of discovery, we had also identified a few areas of academic research that felt lacking in the report. These areas included:
+- The effects of competition on behaviour change (or in general)
+- System 'framing' and promoting healthy behaviours (supporting the idea of switching the system from 'bad' to 'better')
+
+Looking at the points made above, it was clear to the team that we had a lot of discovery left to do before we could even move on to building an initial prototype. FoDoJoHo made the following plan to address these areas of discovery:
+- Using a cultural probe and interview to gain user insight into triggers, anonymity, sharing and rewards
+- Conducting further academic research into competition and the idea of promoting better habits
+
+From here we constructed an skeleton [transcript](https://drive.google.com/open?id=1_1Lj_R_cPTA2Il8B6KMwnjab9WSed5Af) for a semi-open interview and a [cultural probe](https://drive.google.com/open?id=1jYAFdOnmTdg5ibPgYhEUqJADLk3JXdva) that would be used in combination to help gather the required insight. The cultural probe takes the form of a 'habit tracking booklet' in which users are asked to record their state of mind each time they engage in their chosen bad habit (detailed in the interviews). To keep it simple, the probe asks users to write any three words that reflect what they are doing/feeling/thinking when the bad habit triggers. Users can optionally also draw an image to better reflect the trigger.
+
+# Week Actions
+These probes were deployed for a week-long period to 2-3 people per team member. These probes will be collected and analysed in the following week. It was decided that the additional academic research would be post-poned to a later week.
