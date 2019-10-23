@@ -3,7 +3,6 @@
 - Cultural probe and interview return
 - Analysis, discussion and insight gathering from results
 - Academic research compilation
-- Prototype form discussion
 
 ***
 ## Overview Breakdown
