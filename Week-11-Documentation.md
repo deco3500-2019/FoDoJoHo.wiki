@@ -12,6 +12,11 @@
 - Test the UI/UX provided by the Adobe XD prototype against users (Howard, Justin)
 - Continue work on the web application lobby prototype (Fardeen)
 
+### Prototype status:
+Built out the "hero" screens for logon, check-in, battle, elimination, browse and join screens.
+![](https://scontent.fbne3-1.fna.fbcdn.net/v/t1.15752-9/72161173_3026260377598388_5070316078131838976_n.png?_nc_cat=103&_nc_oc=AQl14KrHf0_iQxBPbOZ1mxcht5zpG0dKd0cGWdV92oPTsIZPZ20NVGJxiflHfIAF60s&_nc_ht=scontent.fbne3-1.fna&oh=6ca76e49c8119d4b2cb071bdce7aa314&oe=5E624179)
+
+
 ### Additional Academic Research
 
 ## Competition
