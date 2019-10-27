@@ -26,11 +26,11 @@ The screen-flow brought forward the following ideas for the application:
 - Interview responses support initial research surrounding accountable anonymity - this feature will be pushed into prototyping.  
 
 This initial screen-flow design and the above ideas will be utilised in the base design of FoDoJoHo's prototypes in the upcoming weeks. Key features in the design include:
-- Lobby feature: browse, create and join Bad Habit Battle Royale lobbies. Should include filtering options by profile and lobby type
+- Lobby feature: browse, create and join Bad Habits Battle Royale lobbies. Should include filtering options by profile and lobby type
 - Journal feature: allows for users to retrospectively reflect on their habitual change journal
 - Profile feature: allows users to create a profile that is identified only by a chosen user-name (accountable anonymity).
 
-To compliment the user research, an [academic research document](https://drive.google.com/open?id=1U2ie3CklDC6Lk-bbt1jonsDp5QlGjDf1KyMFUsWyWTE) was created for any additional non-user related research. This document would be used to house all research conducted outside of our design proposal report.
+To compliment the user research, an [academic research document](https://drive.google.com/open?id=1U2ie3CklDC6Lk-bbt1jonsDp5QlGjDf1KyMFUsWyWTE) was created for any additional non-user related research. This document would be used to house all research conducted outside of our design proposal report.The insights of these findings are available in the Week 11 Documentation.
 
 ***
 ## Week Actions
