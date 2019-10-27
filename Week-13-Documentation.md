@@ -3,6 +3,7 @@
 - Promotional Materials + website
 - Finishing touches 
 - Exhibition setup and practice testing
+- See the Talking Points wiki for a brief overview of the justification of research and design changes made in the project.
 
 ### Prototype Status
 * Polished up the prototype for demonstration:
