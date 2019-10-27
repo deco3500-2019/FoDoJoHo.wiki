@@ -7,10 +7,27 @@
 
 ### Prototype status:
 Changes were made after feedback from the team. This included:
-* Added links to as many buttons as possible (to allow for testing of error recovery)
-* Changing the "Join Battle Royale" screen from a modal to a separate screen.
-* Adding "back" buttons to stick with mobile app design conventions.
-* Edited the design patterns for the click-through prototype to unify the modal and form buttons.
-* Created a "create battle royale" form.
-* Added icons to each button.
-* Added a "journal* button to the navigation bar.
+* Edited the design patterns for the click-through prototype to unify the modal, form and battle buttons (they now use the pill buttons).
+* Moved away from the "circle" (also known as Floating Button Action) buttons in the lower right of the battle screens. This was found to be difficult to find as a button, and is not common in iOS apps. The content of the button also seemed out of place. FAB buttons are usually used for primary actions [1], which would have only applied for the battle screen, and not the "Quit" or "Join" screens. As this pattern does not have enough screens to be established, it was removed in favour for the "pill" buttons.
+* Built-out the "journal", "profile" and "win" screens.
+* Re-evaluated the contrast of many pages - particularly the battle creation
+* Split question creation form into two separate areas - "question" and "elaboration". 
+* Made use of microtext (low contrast, smaller help text) and help buttons.
+* Changed the design and position of the "back" and "forward" buttons. The "back" button in the upper left was kept as a redundancy, as it is a commonly used mobile design pattern. All other forms had the buttons shifted to the bottom, to keep with eye flow. The design of these functions were also changed to be more visible.
+
+Design changes made to project:
+* Changed from "bad habits" to "better habits", implementing research from Week 11. This has no functional changes - the framing change is predominantly achieved through wording.
+* Added profile capabilities in response to accountable anonymity research.
+* Changed point system away from money to use "royale points" instead, due to cultural probe feedback.
+
+##### Prototype at the end of Week 12:
+![](https://scontent.fbne3-1.fna.fbcdn.net/v/t1.15752-9/74184902_569385223601708_2233847477453193216_n.png?_nc_cat=100&_nc_oc=AQlCmUWV7R9OfcPq3i4H-hqbYueMCYa39enVWaAA8TzKXGmGRDyjPaWWGL6hPGFpf8k&_nc_ht=scontent.fbne3-1.fna&oh=dcc525ba1b40098a409c6c6efb41b470&oe=5E566D5A)
+
+
+![](https://scontent.fbne3-1.fna.fbcdn.net/v/t1.15752-9/74604672_977562152592142_9149202336814465024_n.png?_nc_cat=109&_nc_oc=AQlx3X8T5zvj2lzInkmvximKCcSMJM6jMjIB0xiZSeG7rU2oTFK_KkrficljxUaZ7AU&_nc_ht=scontent.fbne3-1.fna&oh=52b061dbf95689770bf0ab4979f61681&oe=5E622B5A)
+
+##### Battle pages with updated buttons, new profile page
+![](https://scontent.fbne3-1.fna.fbcdn.net/v/t1.15752-9/74187465_1155638587967458_2935608600627773440_n.png?_nc_cat=109&_nc_oc=AQnOhI8B-Ve64f6DbEewnPGMDPsVz6m4EFX-Dt956MtR2jbTj_OjIIk9YsEu585Fxxc&_nc_ht=scontent.fbne3-1.fna&oh=b121ff61983dcfb5fa84effd9124edcf&oe=5E608689)
+
+### References
+[1] Buttons: Floating Action Button, Material Design. Available at: https://material.io/components/buttons-floating-action-button/
