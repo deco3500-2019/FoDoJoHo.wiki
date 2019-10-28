@@ -39,6 +39,7 @@ Built out the "hero" screens for logon, check-in, battle, elimination, browse an
 ***
 ### Lobby Interaction Prototype
 Created basic lobby functionalities including adding a lobby, joining, starting a match. Used session variables to mock logging in/having a unique user identification.
+There were no css on the website at this stage, only the functionalities mentioned above. This was because the XD prototype was still getting refined. Joseph and Fardeen iterated through different versions of database structures which would match the requirement of the XD prototype. Initially there were no table for participant information, but then Fardeen added that and normalised the database to avoid storing redundant and duplicate data. this increasing the efficiency and simplifying the querying process. 
 
 ***
 
