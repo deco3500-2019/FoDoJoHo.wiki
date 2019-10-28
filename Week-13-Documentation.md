@@ -5,6 +5,12 @@
 - Exhibition setup and practice testing
 - See the Talking Points wiki for a brief overview of the justification of research and design changes made in the project.
 
+## User Testing
+During week 13, two user testing methods were used to understand users better and explore future development potential. 
+Observation and heuristic evaluation are the two methods used. Raw user testing data can be found on https://drive.google.com/drive/folders/1u9PKnaKv-wpbWJTJ8i7QzdWLJaIE7uuT
+
+This user testing defined the issue with user not being able to locate some functionalities that is not obvious and it is necessary to develop our web application to be as detailed as our Adobe XD prototype so that we can conduct full functional testing to match user experience expectation. 
+
 ### Prototype Status
 * Polished up the prototype for demonstration:
 * Added content fill-in forms to further demonstrate how it could be filled out.
