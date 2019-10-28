@@ -36,8 +36,18 @@ Having thoroughly sorted out the details of the exhibition, FoDoJoHo went into t
 * Added profile page lobby confirmation
 * Added mock journal page
 
+### Lobby confirmation code added before the Presentation
+![](https://github.com/deco3500-2019/FoDoJoHo/blob/master/images/Confimation%20Code%20.png)
+
+The confirmation takes the user to their profile and shows them all the Matches they have joined, compared to before where, clicking join would update in the back end however there were no user feedback.
+
 ### Prototype presented on Thursday (updated screens):
 <img src="https://i.imgur.com/p2MqeRS.png" alt="Web changes" height="300">
+
+### Updated Walk though:
+![](https://github.com/deco3500-2019/FoDoJoHo/blob/master/images/V2.gif)
+
+
 
 ***
 ## Week Actions
