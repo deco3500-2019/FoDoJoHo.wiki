@@ -1,6 +1,7 @@
 Welcome to FoDoJoHo's documentation! To simplify your journey through our documentation and design process we have broken each week up into a seperate wiki page and have structured these pages as follows:
 - Week Overview - a succinct summary of the activities completed by the team during that week
 - Overview Breakdown - a breakdown of the above summary including relevant images, files, etc.
+- Prototype Status - from week 11 onwards the team had a running version of the prototypes that were continually being iterated on, this section describes changes that occured to both sets of prototypes in this week
 - Week Actions - a list of the tasks that our team pledged to complete by the following week (more specifically our next Thursday workshop session)
 
 # Week-by-Week Documentation
