@@ -54,7 +54,7 @@ Created basic lobby functionalities including adding a lobby, joining, starting 
 * Join lobbies
 * View lobby player list
 
-<img src="https://i.imgur.com/rjH0MVF.png" alt="BHBR Web Iteration 1" height="400">
+<img src="https://i.imgur.com/rjH0MVF.png" alt="BHBR Web Iteration 1" height="300">
 
 #### Notes about the process
 * Functionality prioritised over styling (waiting on confirmed UI scheme from Adobe XD prototype)
