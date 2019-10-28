@@ -49,14 +49,14 @@ New tables and columns were added to the database to store new information:
 * Another table called lobby join was created to allow for players to join multiple matches
 * Relation view is organised to allow for simple SQL queries
 
-
+![Database](https://github.com/deco3500-2019/FoDoJoHo/blob/master/images/Database%20ER%20Diagram.png)
 
 #### Prototype at the end of Week 12
 Below a prototype walkthrough has been included to represent the state of BHBR at the end of week 12:
 
 ![Database](https://github.com/deco3500-2019/FoDoJoHo/blob/master/images/V1.gif)
 
-![Database](https://github.com/deco3500-2019/FoDoJoHo/blob/master/images/Database%20ER%20Diagram.png)
+
 
 ***
 ## Week Actions
