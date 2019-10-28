@@ -1,38 +1,38 @@
-DECO3500 Bad Habits Battle Royale Application User Testing 
+# DECO3500 Bad Habits Battle Royale Application User Testing 
 
-Application Introduction
+## Application Introduction
 
 Bad Habits Battle Royale is a mobile application that provides a platform that helps people get rid of their benign bad habits.  This application resembles a battle royale game, users are placed in a virtual room with other users who are experiencing same habit and that they are trying to get rid of. At the start of each game, there will be a predefined round time, and the user is required to check in with the app every certain amount of days during this period of time. If a bad habit of that kind is performed by the user, they will lose a rank, and become eliminated if they are below a certain threshold when the battle ends. If a user lasts through the end of the round, they will "win" and continue onto the next round. Every game a user participates in intends to help them practice self-control by restricting the bad habit through an external means.
 
-Tasks for testing 
+### Tasks for testing 
 Task 1: User account 
-Sign up to an account
-Log out of the account
-Log in using the same account
+1. Sign up to an account
+2. Log out of the account
+3. Log in using the same account
 
 Task 2: Create a battle 
-Create a battle 
-Specify all fields
-Finish the creation
+1. Create a battle 
+2. Specify all fields
+3. Finish the creation
 
 Task 3: Join a battle 
-Browse through the battle
-Join the ‘eating well’ battle
-Describe all the details on the battle detail page
+1. Browse through the battle
+2. Join the ‘eating well’ battle
+3. Describe all the details on the battle detail page
 
 Task 4: User profile
-View your own profile
-View the profile of Justin Dong
-View the journals
+1. View your own profile
+2. View the profile of Justin Dong
+3. View the journals
 
 Error metrics
-User required assistance 
-User spent more than 10 seconds trying to figure out a specific functionality 
-Unnecessary clicks
+1. User required assistance 
+2. User spent more than 10 seconds trying to figure out a specific functionality 
+3. Unnecessary clicks
 Exemptions
-Adobe XD prototype constraints 
+1. Adobe XD prototype constraints 
 
-Post-task questions
+### Post-task questions
 Q1: Do you understand how to complete this task?
 Q2: Do you see the control needed for the actions to complete the task?
 Q3: Do you recognise the actions as the correct ones?
