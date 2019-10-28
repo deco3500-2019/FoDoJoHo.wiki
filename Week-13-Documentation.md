@@ -9,7 +9,12 @@
 ## Overview Breakdown
 Week 13 marked DECO3500's prototype exhibition, in light of this FoDoJoHo was busy making final changes to the prototypes while also preparing promotional materials for the exhibition. The team decided to create a poster and promotional website that would house the informative content necessary to explain the idea of BHBR. Links to the promotional material have been included below for reference:
 * Promotional Poster: https://drive.google.com/open?id=1VzgufVDEZzFOBwx5thQNG9OS1eGbnwxT
+<img src="https://github.com/deco3500-2019/FoDoJoHo/blob/master/images/bhbr%20Poster.png" alt="website"  width="65%">
+
 * Promotional Website: https://deco3500-2019.github.io/FoDoJoHo/
+<a href="https://deco3500-2019.github.io/FoDoJoHo/">
+<img src="https://github.com/deco3500-2019/FoDoJoHo/blob/master/images/Screen%20Shot%202019-10-28%20at%202.13.28%20pm.png" alt="website"  width="100%">
+</a>
 
 Also during week 13, two user testing methods were used to understand users better and explore future development potential. Observation and heuristic evaluation were the two methods used and and [user-testing notes](https://drive.google.com/drive/folders/1u9PKnaKv-wpbWJTJ8i7QzdWLJaIE7uuT) from these sessions were taken. This user testing defined the issue with users not being able to locate some non-obvious functionalities - it is necessary to develop our web application to be as detailed as our Adobe XD prototype so that we can conduct full functional testing to match user experience expectation.
 
