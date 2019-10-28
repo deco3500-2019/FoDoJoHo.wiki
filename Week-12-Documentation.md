@@ -31,11 +31,28 @@ Design changes made to project:
 
 ## Web application Status:
 Changes made after results from XD prototype:
-* Major functions were implemented with css to match the style of the XD prototype. 
+* Major functions were implemented with css to match the style of the XD prototype: 
   * Existing User Checking
   * if not exist , creating new user profile
   * Viewing user profile
   * Buttons at the bottom to navigate the different sections
+
+* New tables and columns were added to the database to store new information:
+  * battle royale duration
+  * battle royale Participant limit
+  * battle royale Description
+  * battle royale Checkin Questions 
+  * battle royale Checkin interval
+  * Another table called lobby join was created to allow for players to join multiple matches
+  * And finally all that information is displayed to the user in a organised manner.
+
+### Here is a walkthrough of the web app
+
+![](https://github.com/deco3500-2019/FoDoJoHo/blob/master/images/ezgif-4-3fdb4dd7e3f1.gif)
+
+### New Database Model 
+
+![](https://github.com/deco3500-2019/FoDoJoHo/blob/master/images/Database%20ER%20Diagram.png)
 
 
 ## References
