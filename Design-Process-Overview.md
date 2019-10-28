@@ -10,7 +10,8 @@ Promotion Website: https://deco3500-2019.github.io/FoDoJoHo/
 ***
 
 # Prototype and Deployment Instructions
-Adobe XD prototype link: https://xd.adobe.com/spec/05bd852e-8fd8-402f-554f-beeb5f84e9e9-738c/ 
+Adobe XD prototype link: https://xd.adobe.com/spec/05bd852e-8fd8-402f-554f-beeb5f84e9e9-738c/
+
 Web application link: https://s4484899-bhbr.uqcloud.net/
 
 ***
