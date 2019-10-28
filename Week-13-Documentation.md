@@ -37,7 +37,7 @@ Having thoroughly sorted out the details of the exhibition, FoDoJoHo went into t
 * Added mock journal page
 
 ### Prototype presented on Thursday:
-<img src="https://imgur.com/p2MqeRS" alt="Web changes" height="300">
+<img src="https://i.imgur.com/p2MqeRS.png" alt="Web changes" height="300">
 
 ***
 ## Week Actions
