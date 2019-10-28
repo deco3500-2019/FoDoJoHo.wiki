@@ -47,22 +47,22 @@ The ‘lobby interaction’ web application prototype was developed as a horizon
 ***
 
 # Team Roles & Work Completed
-_Joseph Moroney _
+__Joseph Moroney__
 Cultural probe user evaluation 
 Construction of the basic functionality of website prototype
 Additional user testing into the flow of the website.
 
-_Fardeen Rashid_
+__Fardeen Rashid__
 Cultural probe user evaluation 
 Construction and styling of the website prototype
 Database and web programming
 
-_Justin Dong_
+__Justin Dong__
 Cultural probe user evaluation 
 Academic research, recommendation of design changes
 Adobe XD prototype development
 
-_Zhe Chen (Howard)_
+__Zhe Chen (Howard)__
 Cultural probe user evaluation 
 Click-through prototype user testing and evaluation
 Adobe XD prototype development
