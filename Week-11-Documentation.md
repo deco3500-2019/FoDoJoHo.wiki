@@ -5,10 +5,18 @@
 - Continuing further academic research & anaylsis
 ***
 ## Week Breakdown
+The mid-semester break and week 11 revolved around developing the two distinct BHBR prototypes. Fardeen and Joseph started work on the lobby interaction prototype (web environment) while Justin and Howard looked into prototyping the vertical walkthrough of the system in Adobe XD. The prototype work conducted for this week has been discussed in greater detail below in the 'Prototype Status' section of this documentation wiki.
 
+In addition to this prototype development, further academic research was conducted and added to FoDoJoHo's previously created [research document](https://drive.google.com/open?id=1U2ie3CklDC6Lk-bbt1jonsDp5QlGjDf1KyMFUsWyWTE). Concerns from the tutors had been raised regarding how the system currently is too focused on 'bad habits' - this gave the team the idea to re-frame the application to look into 'bettering' habits instead. To confirm our idea, research into framing was conducted and the derived insights have been included in the research document linked above. Research was also expanded to the idea of competition - how this can be facilitated, encouraged and created. This research in combination with previous proposal and user research gave FoDoJoHo the following design directions moving forward:
+
+* Change from "bad habits battle royale" to "better habits battle royale" decided from probe analysis and research. Benefits include increased emotional investment, more positive relationship with application. This may also promote positive affect when reporting on a good habit, rather than negative affect when reporting on a bad one. (seen in cultural probes when players relapse/achieve).
+* Remove monetary input feature - don't want to make players have a negative relationship with the app.
+* Add a friend function: previous research emphasises the importance of a lasting bond (Alcoholics anonymous, group therapy). Probe participants also stated that they may be more competitive against people that they know - the friend function solves both anonymity and competitiveness problems with this, as you can be paired with people that you "semi-know". The "smart pairing" of location + degrees of separation from friends should ensure that people are both unfamiliar with some people and familiar with others.
+
+It is hoped that these design changes will allow for Better Habits Battle Royale to match the mental model users have of this system while also generally improving user-experience across the application.
 ***
 
-## Prototype status
+## Prototype Status
 ### Clickthrough Prototype 
 Built out the "hero" screens for logon, check-in, battle, elimination, browse and join screens over the mid-semester break. 
 
@@ -39,8 +47,19 @@ Built out the "hero" screens for logon, check-in, battle, elimination, browse an
 ***
 ### Lobby Interaction Prototype
 Created basic lobby functionalities including adding a lobby, joining, starting a match. Used session variables to mock logging in/having a unique user identification.
-There were no css on the website at this stage, only the functionalities mentioned above. This was because the XD prototype was still getting refined. Joseph and Fardeen iterated through different versions of database structures which would match the requirement of the XD prototype. Initially there were no table for participant information, but then Fardeen added that and normalised the database to avoid storing redundant and duplicate data. this increasing the efficiency and simplifying the querying process. 
 
+#### The prototype at end of Week 11
+* Unique login (mocked with session variables)
+* Create lobbies
+* Join lobbies
+* View lobby player list
+
+<img scr="https://i.imgur.com/rjH0MVF.png" alt="BHBR Web Iteration 1" height="400">
+
+#### Notes about the process
+* Functionality prioritised over styling (waiting on confirmed UI scheme from Adobe XD prototype)
+* Database restructuring required - lobbies need their own table with a foreign key linking to players (will help simplify queries in the future)
+* Playing match functionality to be added
 ***
 
 ### Week Actions
