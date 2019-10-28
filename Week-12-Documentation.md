@@ -29,5 +29,6 @@ Design changes made to project:
 ### Battle pages with updated buttons, new profile page
 ![](https://scontent.fbne3-1.fna.fbcdn.net/v/t1.15752-9/74187465_1155638587967458_2935608600627773440_n.png?_nc_cat=109&_nc_oc=AQnOhI8B-Ve64f6DbEewnPGMDPsVz6m4EFX-Dt956MtR2jbTj_OjIIk9YsEu585Fxxc&_nc_ht=scontent.fbne3-1.fna&oh=b121ff61983dcfb5fa84effd9124edcf&oe=5E608689)
 
+
 ## References
 [1] Buttons: Floating Action Button, Material Design. Available at: https://material.io/components/buttons-floating-action-button/
