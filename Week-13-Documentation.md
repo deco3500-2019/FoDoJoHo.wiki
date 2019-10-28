@@ -36,7 +36,7 @@ Having thoroughly sorted out the details of the exhibition, FoDoJoHo went into t
 * Added profile page lobby confirmation
 * Added mock journal page
 
-### Prototype presented on Thursday:
+### Prototype presented on Thursday (updated screens):
 <img src="https://i.imgur.com/p2MqeRS.png" alt="Web changes" height="300">
 
 ***
