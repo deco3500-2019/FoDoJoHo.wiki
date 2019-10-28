@@ -17,6 +17,7 @@ Due to varying deployment times a few of the probes were still being finished by
 - The majority of participants were unsure about the 'trigger' of their habit during interviews however the cultural probes helped identify it (common situations/phrases evident in responses)
 - When asked if giving money as an incentive for participating in the cultural probe, participants replied that they would probably be discouraged from participating in the first place, and, as one participant said, it "would feel like I'm being put to ransom".
 - The probe activity also prompted several participants to continue doing/not doing the habit after they completed the activity.
+
 A full list of further [cultural probe insights](https://drive.google.com/open?id=1DAZgt3L-TYU8RhYIR7mpIBZCiUp5e-8f) has been included in our documentation drive for a more detailed investigation.
 
 The team used these insights to begin to think of features that would help facilitate these responses in the application - this was done in the workshop session via a screen-flow on one of the whiteboards (ideating through potential screens of the BHBR application).
