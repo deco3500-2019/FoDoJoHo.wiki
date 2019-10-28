@@ -33,7 +33,7 @@ This initial screen-flow design and the above ideas will be utilised in the base
 - Journal feature: allows for users to retrospectively reflect on their habitual change journal
 - Profile feature: allows users to create a profile that is identified only by a chosen user-name (accountable anonymity).
 
-To compliment the user research, an [academic research document](https://drive.google.com/open?id=1U2ie3CklDC6Lk-bbt1jonsDp5QlGjDf1KyMFUsWyWTE) was created for any additional non-user related research. This document would be used to house all research conducted outside of our design proposal report.The insights of these findings are available in the Week 11 Documentation.
+To compliment the user research, an [academic research document](https://drive.google.com/open?id=1U2ie3CklDC6Lk-bbt1jonsDp5QlGjDf1KyMFUsWyWTE) was created for any additional non-user related research. This document would be used to house all research conducted outside of our design proposal report.
 
 ***
 ## Week Actions
