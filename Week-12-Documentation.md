@@ -5,6 +5,17 @@
 - Lobby interaction process testing
 ***
 ## Overview Breakdown
+Week 12 saw FoDoJoHo continuing development on both prototypes - this week specifically had a focus on implementing the design changes uncovered from the combination of academic research and cultural probe findings highlighted in last week's documentation. These changes have been explained in depth below in the 'Prototype Status' section of this documentation.
+
+During last week's standup, one of the biggest pieces of feedback the team received regarded the lobby system - more specifically the fact that it had not currently been tested. Tutor Maddie mentioned that some of the terminology used in the application as well as the general process of a BHBR match could be confusing to some users and advised us to try and test this. Since our web application prototype was not 100% ready for testing, the team decided to take a quick and dirty approach to test this by using a paper prototype. This prototype took the form of a paper flow-diagram in which participants were asked to order cards to best represent how they would expect the lobby system to work. There was a total of 10 possible cards to choose from with only 5 placable positions. An example of one of the user responses has been included below:
+
+![Lobby Testing](https://i.imgur.com/CDtGcWV.jpg)
+
+The [results](https://drive.google.com/open?id=1cWDdDLiyFgoMjHeLM6MYoDlLRTOZCI8F) from this testing session shared the following insights about the BHBR lobby system:
+* The term 'check-in' has connotations of something that happens before an activity starts: BHBR will need to make sure that this term is thoroughly explained to users to make sure they understand how check-ins fit into the lobby system
+* Need for UI to assist with process: when testing the process without a user-interface, it becomes very clear how important it will be to guide users through the lobby process to avoid confusion. From the 4 user responses, none show to be identical; BHBR will need to ensure that users can be seamlessly guided through the application via the UI flow alone
+
+These insights will be incorporated into the BHBR prototypes in the coming week.
 
 ***
 
@@ -56,10 +67,9 @@ Below a prototype walkthrough has been included to represent the state of BHBR a
 
 ![Database](https://github.com/deco3500-2019/FoDoJoHo/blob/master/images/V1.gif)
 
-
-
 ***
-## Week Actions
+## Week Actions 
+- Address user-testing feedback from lobby interaction testing session
 - Begin work on the promotional materials (Poster - Fardeen, Website - Joseph)
 - Clickthrough prototype finalisation (Justin)
 - Clickthrough heuristics testing (Howard)
